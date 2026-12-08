@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "2.19.0"
+  version: "2.20.1"
 
 package:
   name: ibm-watsonx-orchestrate-core
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/IBM/ibm-watsonx-orchestrate-adk/archive/refs/tags/${{ version }}.tar.gz
-  sha256: ae99a16d5cf48005ad4ecb817d2d74fea1029e60c5cd66f044dd54bd04351deb
+  sha256: b5a00c693c7161894dc52306f037671767d72938f5b9eade372ca5949245cdb9
 
 build:
   number: 0
